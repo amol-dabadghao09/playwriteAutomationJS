@@ -45,7 +45,7 @@ test('test_7', async ({page}) => {
     // test.setTimeout(90000);
     await page.goto('https://automationexercise.com/');
     console.log("Test 7 executed");
-});
+});                                     
 
 // test.only can be used to run only this test
 // test.skip can be used to skip this test

@@ -33,7 +33,7 @@ test.only('handle multiple windows', async () => {
     await page1.locator("//a[text()='OrangeHRM, Inc']").click();
     
     const newPage =  await pagePromise;
-    await expect(newPage).toHaveTitle("Human Resources Management Software | HRMS | OrangeHRM");
+    await expect(newPage).toHaveTitle("OrangeHRM: All in One HR Software for Businesses | OrangeHRM");
 
     await page1.waitForTimeout(2000);
     await newPage.waitForTimeout(2000);
